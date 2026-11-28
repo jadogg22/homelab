@@ -21,9 +21,11 @@ service:
   dns-tcp:
     enabled: true
     type: ClusterIP
+    externalTrafficPolicy: null
   dns-udp:
     enabled: true
     type: ClusterIP
+    externalTrafficPolicy: null
   main:
     ports:
       http:
