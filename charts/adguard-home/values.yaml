@@ -1,3 +1,6 @@
+controller:
+  replicas: 0 # DNS moved to dns01; preserve config/work claims.
+
 env:
   TZ: America/Denver
 
@@ -17,16 +20,10 @@ persistence:
 service:
   dns-tcp:
     enabled: true
-    type: LoadBalancer
-    loadBalancerIP: 10.0.1.151
-    externalTrafficPolicy: Cluster
-
+    type: ClusterIP
   dns-udp:
     enabled: true
-    type: LoadBalancer
-    loadBalancerIP: 10.0.1.151
-    externalTrafficPolicy: Cluster
-
+    type: ClusterIP
   main:
     ports:
       http:
