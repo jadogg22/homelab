@@ -1,3 +1,5 @@
+controller:
+  replicas: 0 # Dashboard moved to apps-core.
 # 1. Access & Security
 ingress:
   main:
