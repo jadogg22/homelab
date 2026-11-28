@@ -1,5 +1,6 @@
 controllers:
   main:
+    replicas: 0 # Writer migrated to apps-core; preserve PVC and Service.
     pod:
       hostNetwork: true
       dnsPolicy: ClusterFirstWithHostNet
