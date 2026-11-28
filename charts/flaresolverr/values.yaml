@@ -1,5 +1,6 @@
 controllers:
   main:
+    replicas: 0 # Writer migrated to apps-media (10.0.2.130); preserve PVC and Service.
     containers:
       main:
         image:
