@@ -1,3 +1,4 @@
+replicaCount: 0 # Writer migrated to apps-core; preserve PVC and Service.
 # 1. DISABLE embedded DB
 mariadb:
   enabled: false
