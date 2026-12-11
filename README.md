@@ -1,3 +1,16 @@
+> [!WARNING]
+> **This project is archived and superseded.** As of December 11, 2026 the three cluster nodes
+> (`10.0.1.101`–`103`), the old Traefik proxy (`10.0.1.150`) and the generic MariaDB endpoint
+> (`10.0.1.159`) are powered off and unreachable. All production services now run as Docker
+> guests on the Proxmox host `pve01` (`10.0.2.100`).
+>
+> **New home:** <https://github.com/jadogg22/proxmox-homelab> — inventory, migration history,
+> runbooks and Ansible maintenance tooling live there.
+>
+> The TrueNAS at `10.0.1.50` remains in service (Jellyfin, media library, backup target).
+> This repository is kept read-only as a historical record of the e-waste Kubernetes cluster
+> and the migration that moved off it. Do not push new work here.
+
 # 🏠 E-Waste Homelab Kubernetes Cluster (Talos Linux)
 
 At work in order to comply with security policies, We were going to need to update our old workstation boxes to something with tpm2 support.
